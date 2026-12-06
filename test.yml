@@ -1,10 +1,13 @@
 ---
-- hosts: all
+- name: Testing andrewrothstein.cmctl
+  hosts: all
   roles:
-  - role: '{{ playbook_dir }}'
+    - role: '{{ playbook_dir }}'
   tasks:
-  - command: cmctl version --client
-    register: cmctl_test_output
-  - name: cmctl version --client
-    debug:
-      msg: '{{ cmctl_test_output.stdout }}'
+    - name: Executing 'cmctl version --client'
+      ansible.builtin.command: cmctl version --client
+      changed_when: false
+      register: cmctl_test_output
+    - name: Output from 'cmctl version --client'
+      ansible.builtin.debug:
+        msg: '{{ cmctl_test_output.stdout }}'
