@@ -1,7 +1,10 @@
 ---
 # vars file for cmctl
 cmctl_platform: '{{ cmctl_os }}-{{ cmctl_arch }}'
-cmctl_url: '{{ cmctl_mirror }}/v{{ cmctl_ver }}/cmctl-{{ cmctl_platform }}.{{ cmctl_archive_type | default("tar.gz") }}'
+# archives are named cmctl_<os>_<arch> as of 2.x, cmctl-<os>-<arch> before
+cmctl_archive_sep: '{{ "_" if cmctl_ver is version("2.0.0", ">=") else "-" }}'
+cmctl_archive: 'cmctl{{ cmctl_archive_sep }}{{ cmctl_os }}{{ cmctl_archive_sep }}{{ cmctl_arch }}.{{ cmctl_archive_type | default("tar.gz") }}'
+cmctl_url: '{{ cmctl_mirror }}/v{{ cmctl_ver }}/{{ cmctl_archive }}'
 cmctl_tmp_archive: /tmp/cmctl-{{ cmctl_platform }}-{{ cmctl_ver }}.{{ cmctl_archive_type | default("tar.gz") }}
 cmctl_checksum: '{{ cmctl_checksums[cmctl_ver][cmctl_platform] }}'
 cmctl_install_dir: '{{ cmctl_parent_install_dir }}/cmctl-{{ cmctl_platform }}-{{ cmctl_ver }}'

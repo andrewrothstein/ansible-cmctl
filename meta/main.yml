@@ -3,9 +3,8 @@ galaxy_info:
   author: Andrew Rothstein
   description: cmctl
   company: BlackRock Financial Management
-  license:
-    - MIT
-  min_ansible_version: 2.0
+  license: MIT
+  min_ansible_version: '2.0'
   platforms:
     - name: Alpine
       versions:
@@ -36,5 +35,3 @@ galaxy_info:
     - development
   role_name: cmctl
   namespace: andrewrothstein
-dependencies:
-  - andrewrothstein.unarchive-deps
