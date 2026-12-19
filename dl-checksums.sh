@@ -85,6 +85,6 @@ dl_ver() {
     fi
 }
 
-for v in "${@:-2.6.2}"; do
+for v in "${@:-2.7.0}"; do
     dl_ver "$v"
 done

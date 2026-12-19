@@ -1,6 +1,6 @@
 ---
 # defaults file for cmctl
-cmctl_ver: 2.6.2
+cmctl_ver: 2.7.0
 # cmctl >= 2.0.0 is released from cert-manager/cmctl,
 # older versions were released from cert-manager/cert-manager
 cmctl_mirror: >-
@@ -740,3 +740,17 @@ cmctl_checksums:
     linux-ppc64le: sha256:c8901ce2f165bfaa67edcc706aa0f2fdfdc5f2ec55bc21f20f61b48170cc3cc6
     # https://github.com/cert-manager/cmctl/releases/download/v2.6.2/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:f337a8b7399977a0d5aaea67b6a2128244276952427aeb933c72b1d8a9b7bc00
+  # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/checksums.txt
+  '2.7.0':
+    # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_darwin_amd64.tar.gz
+    darwin-amd64: sha256:5ad138acddbea3fe01704420bacc0d462b00a4db673a4b1e741f567f0f902713
+    # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_darwin_arm64.tar.gz
+    darwin-arm64: sha256:b356fdab9a5801f7860ab84151def9506f2af797e0a5e19023864149b31b557e
+    # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_linux_amd64.tar.gz
+    linux-amd64: sha256:550e31cd5147b68b032e3cf3f85f3da19f5944a9b88b385edd58b7b79dc2e8c7
+    # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_linux_arm64.tar.gz
+    linux-arm64: sha256:b7661ec223ab2904b2b448e508075dd6854ef42b56dd228fa48710ae60c9d246
+    # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_linux_ppc64le.tar.gz
+    linux-ppc64le: sha256:d8e7aacbac9bad1d15d8effc11da46107541036d4d4d5d787c894f4f5a9dcfe5
+    # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_windows_amd64.tar.gz
+    windows-amd64: sha256:00bca41820ba888b997440ed952ff837a25db98d5fa9167253f36dee85958c55
