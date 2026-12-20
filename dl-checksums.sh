@@ -71,16 +71,20 @@ dl_ver() {
         dl_v2 "$ver" "$lchecksums" darwin amd64
         dl_v2 "$ver" "$lchecksums" darwin arm64
         dl_v2 "$ver" "$lchecksums" linux amd64
+        dl_v2 "$ver" "$lchecksums" linux arm
         dl_v2 "$ver" "$lchecksums" linux arm64
         dl_v2 "$ver" "$lchecksums" linux ppc64le
+        dl_v2 "$ver" "$lchecksums" linux s390x
         dl_v2 "$ver" "$lchecksums" windows amd64
     else
         printf "  '%s':\n" "$ver"
         dl_v1 "$ver" darwin amd64
         dl_v1 "$ver" darwin arm64
         dl_v1 "$ver" linux amd64
+        dl_v1 "$ver" linux arm
         dl_v1 "$ver" linux arm64
         dl_v1 "$ver" linux ppc64le
+        dl_v1 "$ver" linux s390x
         dl_v1 "$ver" windows amd64
     fi
 }
