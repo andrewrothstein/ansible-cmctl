@@ -11,7 +11,9 @@ cmctl_os: linux
 cmctl_arch_map:
   aarch64: arm64
   arm64: arm64
+  armv7l: arm
   ppc64le: ppc64le
+  s390x: s390x
   x86_64: amd64
 cmctl_arch: '{{ cmctl_arch_map[ansible_architecture] }}'
 cmctl_parent_install_dir: /usr/local
@@ -23,10 +25,14 @@ cmctl_checksums:
     darwin-arm64: sha256:5b76cb57a2ba49086d5d3e630a1175125771e638fb9c233c1c2b38b16c18049e
     # https://github.com/cert-manager/cert-manager/releases/download/v1.7.1/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:a4dbcf7c6f933f724db026bd5a11d834df51533941e1be4bdd8166e85816b6fc
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.7.1/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:48c382a1a96886400f75f43d3e63b9b90e65c9c996b5604a6621d5351ab88fe6
     # https://github.com/cert-manager/cert-manager/releases/download/v1.7.1/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:b7b3bec60f64bf2942b78be62b4689cbc6e8c4b75eaa38878a8aeeb7a5cb2f98
     # https://github.com/cert-manager/cert-manager/releases/download/v1.7.1/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:4372840e6cabde594e062f4fa59b9aa157be03105b7f207b7794f44c94cac4f6
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.7.1/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:3bdfc2801b78f99beff6a9570ad336124199cc673186ed61843cd7522d1d0368
     # https://github.com/cert-manager/cert-manager/releases/download/v1.7.1/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:661bc496e4a37fbfe2e911591db4ffb415525ee7c0f3b6572a0421e935a171b7
   '1.8.0':
@@ -36,10 +42,14 @@ cmctl_checksums:
     darwin-arm64: sha256:d3d5bc075580d4fe85c15d14033c0da8438ed8fb054bb7a492c780cb9c8faa1f
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:ab535d6d6146518852f5af86946e2dd25820c6014d65b437d3a41f9503d01821
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:5f4461e3fe4184e92b50262658ed0e61cfbd23ac28296875bc947ba7e41e024a
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:39aedfb8d44b0378b4fafb2f224740aed3aee3de5df0072ed75ca2eb07e7d4d3
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:c554874fcca61a54c513d1a9b20e6311ebdcf6c9e866f823d6e1bebc26bcb2ee
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:19d3f73db735a099c0fa7e9e75018e399e152e87031f085153dc179919e723f7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:639d6c02c7956e7c2a5e42ff4b99fd742b7a5e10eb97777ece34c46daf301272
   '1.8.1':
@@ -49,10 +59,14 @@ cmctl_checksums:
     darwin-arm64: sha256:325d4555366a81ece117c26a245a68f80b03e6054d2c70ef06139eb72044667c
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.1/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:3052548de1acf7a04002dd47b7a799151d8f98bc1bae9c1af1b5235578fa1a0c
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.8.1/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:16c2ab78a2347759675025b42ff720252b2fc9f28aac7cd4f65dc94da38e5f8b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.1/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:fbb7cdc1e3887e956ad50ce5e2ea694cc0dedc455a6a6a1eae0f397547355758
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.1/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:e8b3bad663811dbe847a7d6608c7ebdc28b7c1687f2b8e9d222cebfb60a6119e
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.8.1/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:6d1dd9e86d3603236b062436189c27ffa0eede7bfde826d4a9c1b058f098fd66
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.1/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:af25e854b45a86f45f8e582bae1fb973b0714e6ac69f17d5049a085f5ea457a2
   '1.8.2':
@@ -62,10 +76,14 @@ cmctl_checksums:
     darwin-arm64: sha256:e4607ff5194abc8216f46da3963432c8be53e645c733297ef7fddf5b38c69015
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.2/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:10bde6a2fd15e42626435abe8a368e4240cc6ef6896b50abc39c0b2ddd17e554
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.8.2/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:9559858abfb5e99c235e880ec9274d68441e4e72f1214fec6deca0fa47dcb2e3
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.2/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:646c9e214a590b7ef344680840b636428c76af1750b374b004c1674f5becb77b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.2/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:6a0b083ff4f6690d4ad4a52e81b1e5b2d958a6462e577b54c5d8db9ab8bb4abb
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.8.2/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:eb54b3f0625e3bc3cf8ccb5fc8b5c7fedaeadd1e7342193d26b113c840692e78
     # https://github.com/cert-manager/cert-manager/releases/download/v1.8.2/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:3cec78f952f3da7af80d4e54747d53631cf0511bdf4dc08f7c22afbb0daf2c3b
   '1.9.0':
@@ -75,10 +93,14 @@ cmctl_checksums:
     darwin-arm64: sha256:0bebab21229e2e9e27baf7a5f63a3a801ca93e7d28a6df075a5b3b17329b70e3
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.0/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:6ded406435a48612d49886c7e8fd06ce4f70ce0ec5c9e20075815f794495c6b1
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.9.0/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:e1ef8282352cf3806e3d577fb207d3f534bc61389eb8a3c05aaabefcfae711e9
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.0/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:d4465f76d9d1f1bbf9e9b6ccf5676828b026a09b8cfcbd1af8478436eb278b78
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.0/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:ae56ed4b0accbf6c9a1cc863004352424a8a283826f30d8ee72d0fce5bad6b4f
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.9.0/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:20954d07a4626e17c107b7e55f656fb31a1d6a596691aecc1e16cc773e640d6c
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.0/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:f8266adccf7aaf0a55881e969f291ef273d8dbd0bd95638b994200acc670fc44
   '1.9.1':
@@ -88,10 +110,14 @@ cmctl_checksums:
     darwin-arm64: sha256:756b78f577ffd2b9cbbd7d5af9b2c05fac4cd1e6386d2a3d6a73e0cd0e7bb7fc
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.1/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:1313457630f77c334fee8c0ac847bde3ea040e39b4a98e3f35bf58ab00fe5766
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.9.1/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:2f4aa1c3f14adaa92f2e622c8fc35b9b5802c13d8344bfadbdb6cff6eaf5b562
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.1/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:a2ac8f791c93687040a5e8feecfc0885ed3597125ee277afeb08e164e9c638d2
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.1/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:961d4b5b38527c912b2079998269b671c09ed3f7736f038cbfe88224b4240489
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.9.1/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:e8fea3546ccb0dd14517ed5359c245444e95212ea3033e019c7d4e9bf1f814d6
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.1/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:2b4677dd822936ec93773693747de38050b646320a174eeb41b124d5d552685f
   '1.9.2':
@@ -101,10 +127,14 @@ cmctl_checksums:
     darwin-arm64: sha256:8f47997e0800d7199784026694bba409b7462d1daf966c28f09b1bf7892d039c
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.2/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:8d52457bcb6455e5f658bb8aca1ce87c58d5d352ef93e35c8b399ef619d4ca4b
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.9.2/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:e6f47a5eaa02ade6a43d60ca3bd819af381cbe72ae27b39aa13465fad26f370b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.2/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:3ff661076f3bef182f3007078b68d02f52b7bc2ed63a45f9b34f56c698eee78d
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.2/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:7937b4da6ef6a26121845586e963622a86fdc7157a8c23b778850dce92b647d0
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.9.2/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:0aeff7d9d440026df2a3771376a961e1b6b2b1c48952753b918732946854d805
     # https://github.com/cert-manager/cert-manager/releases/download/v1.9.2/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:914e8e9856e1e51a62de22f314fad6b47727323219b142a41ac4f78f741d30ad
   '1.10.0':
@@ -114,10 +144,14 @@ cmctl_checksums:
     darwin-arm64: sha256:274503ed1dc28d45f5a886ffd4c5c9bb0e92385239e071edbe118c41dcff64fa
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.0/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:cbd9a4b94e08e69060976fe05763ab199c0f0a7e35300d45add8656b4573c0c6
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.10.0/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:70394f4a13389caf38a4f5d40582fee7796f239704aa3a262841af7f34269386
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.0/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:5e33c40541bbf112e99bc3bbb89e3da120c0a5c8587b66c1a55f93da45993ac9
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.0/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:6fbacf8dc34a5ff19ca0429328dfeeb33c90ed4843042edb5d0004b527b10a62
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.10.0/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:e229c03b118aa61db2434408ab846f14044318f3d4a2b7ca8334f6596df88b7c
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.0/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:ce5f49c69f117c3b0ad6723775fdc69926799713ef604ed6c47a83dc11f4193a
   '1.10.1':
@@ -127,10 +161,14 @@ cmctl_checksums:
     darwin-arm64: sha256:2da28075b92f3b9289cb62a4dd33eb1e6e765e9ddf74d8aa946801594bf42052
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.1/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:c0996ec98b87c8ee2854162da25238c4e74092c3ab156710619423f794eb1aa6
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.10.1/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:227ac343cdb434eb76a279d2eb37708e08e0e69cd91263211c0b5b2604b677a1
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.1/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:3c9a4f075a00e620f911e88ef5b4fbd9511c9c62b38943329f9077df802d9f1c
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.1/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:a6b8b7a580721d6d87105e3bab720ed9ce70adf63bfa9a68783d1db96b2fc5e5
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.10.1/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:682c3a1ff1b2a3719a62fd6f060e2033483d727c37d01cb0b235b500e2a836bc
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.1/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:ef46fb8bab2ad0191ca5e73b29085325ac4e199e5be06ec2ff8939973e4b1446
   '1.10.2':
@@ -140,10 +178,14 @@ cmctl_checksums:
     darwin-arm64: sha256:1aa1e9215dc62d5bde3029b8e8455962bf37c2567272e3b429fd24d0ecf648f9
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.2/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:be8a84bc7e19c28e95250c3999a85d62bae1dcbc747bd86f1377b30df999d7a4
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.10.2/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:7a4b419d510aabcf83a5da6b2d49b6b73f31e4a8393e967fef4ea971ed49a1d8
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.2/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:7604e3194f9878509825bd15951ad41475bd2231403c11508ef3508e47301527
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.2/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:69b855c290cd447bca31821ccd7cbe71cd9c47c62a9d66259da6f9bcef9845c8
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.10.2/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:c6c19824a6084232f9ce9e4f1bd0cbedc5e65d5a04b9fef48c5a854774ec4393
     # https://github.com/cert-manager/cert-manager/releases/download/v1.10.2/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:f26f560d5f326883d61fdcb1a1916386936fb123d057944204e404d1b74372ef
   '1.11.0':
@@ -153,10 +195,14 @@ cmctl_checksums:
     darwin-arm64: sha256:9e7c5e30ad8a3a1e90b5bc3507f14707bb38f31c838112ce4ca2c2b58f15a4c7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.0/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:3683766169cb71734bee17697490b696dd4416942dbb8ab28ce766a9c5ffa42b
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.0/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:bae9d2555510c64b5e585195f2ff0aa9487a4297789322cb7dabaaaca472e3a0
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.0/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:2b60f6fdb1dbb109f4c4cf1e192498f0dff87e63ce999a29a17af532a85ba1b9
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.0/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:a94ee714bf6e36870a9e610f9823b65303db8e91a5eb50fbb0a77549e9201ae0
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.0/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:83b5638e0bbeb83c3be27674fbaf7014b9b29005294dcaed38bdf5dcbab2f09a
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.0/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:e90d7a091df2d88dee4d077b8dbbf0eb5b881d0a6e9fd158d9b5899650edfa1d
   '1.11.1':
@@ -166,10 +212,14 @@ cmctl_checksums:
     darwin-arm64: sha256:34694a069bc3792ccf7771e72c1257cc1de7838838e44406849cf627d82dbeb9
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.1/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:308b27c1bebf7f09ddfe8481d31230a77ac615d927ba2a56eec2bbe8587b15ff
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.1/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:ac363d070bcefa76090b2b70cd445dc074d176b8439d0b76e4ed54e0db0fe3ab
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.1/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:5a5a81945c2d7d1db81e04088485236bca79561cd52d0fc5a3ff7123796c2a97
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.1/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:27975f697fa4c038d5f5c3721d9e0bc42812259942c0bb045ddc27b97dc5ea18
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.1/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:d52a28bbf17711e072025ab398b22e72489dacdd20e02de33dbd53d1c6d45ee1
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.1/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:ea08ad077cc32e71c12c51ea5ce1feedc5f047839d6daff28d458ea768ca67fa
   '1.11.2':
@@ -179,10 +229,14 @@ cmctl_checksums:
     darwin-arm64: sha256:83593e4939da3bd6e2085cb4639843b37b509f3f47b7d17555d13329c616cc71
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.2/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:a7f4779c4c0e62b1b24d46ca2bc95be5c970d5785b297ff4250425ad53142b2d
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.2/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:02dd93d04a3b43283b68a647d3583ff64ef2f4ec8c0f36c404b3f645df33f0eb
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.2/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:f6e75d704c2e4c52c72e57f6f0b4c275afb0c2891e1dc4c6e75b9261cba003b8
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.2/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:a65faa9d8c26689ab3dcbb9a3b1a6aee6c6accfeb6c006bcb6d6bc014b9813d6
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.2/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:a5aea61c2aa3cd8d61b5c100d4ce9b9b49d4091a82f6f40c88ed9b54d6dff33a
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.2/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:61ee6965b5e45d39364893cdfd4306814f1e727208f76c5f1bfb084fea56caaf
   '1.11.3':
@@ -192,10 +246,14 @@ cmctl_checksums:
     darwin-arm64: sha256:3f96c94074d05d95b3279ad677cb8df7e4144474723bf59a267b070ae1a73001
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.3/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:9416dc1d329158874fdecd82d282d549042515a5557cd4994a81dbebaa9290cf
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.3/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:3aa0688772844b4e4c6cf104360a6222c651827830216021effa22dbb82cece9
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.3/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:3a33e8de630325b31f1dd7344505403703250cb468acb6930dcb90bc914d27a0
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.3/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:d02bef546f99ec1bbffd7b0f8a9449b6a59f122be8dbfcd53248cad7894f7e41
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.3/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:65261f277fff252e4c02a9fd8c963254690eeded1b4c98efc755659276be432d
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.3/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:be8c338f16d3abed542003d7515d0d6b469d98a7d00c8f508d9612ecd52ff523
   '1.11.4':
@@ -205,10 +263,14 @@ cmctl_checksums:
     darwin-arm64: sha256:a9e05e994b578227efc01ef36a7fe1c0b14962ae66169e9a5031762d22e29152
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.4/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:a2e808222a3d353f81ab775dcb5bd40542326a8940c46748536d1a181ffc24dc
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.4/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:3fa89d884992d2d4e002d0f16a6aa284286e2f88a5d8f0f0ebf7361ed88c0542
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.4/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:b54b33976d663e49c7596a9b094437c2f2a771ce871a1ad1c162fb4572e504af
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.4/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:967c18d0e725a6a00d5501230b42adc602216c11f5ca0124ab2f835057871afe
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.4/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:63c7743d21d92cbdc1d01fae7afce1e5293145c5c6ef0b58b45b4925b1fc90fd
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.4/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:fc56d4afd3e0f2b1abbe35796b1fbfeb2355f4e57e89c025efaf988a5416f4ab
   '1.11.5':
@@ -218,10 +280,14 @@ cmctl_checksums:
     darwin-arm64: sha256:2621c970357becaca8b16772875dceaad3a2a2e75401d28eb24818e3ce0c8e5f
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.5/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:1be200c5cc21e8f13bdd1ba420226c877ce646b229c29d893dca19e47eab41c0
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.5/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:75bb7e0b9b3200f62f60be54899372fc0a17375ec250ceb2fdd63922a7941fa0
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.5/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:5b6eab70bfe80a118891825a9a3bc5511ee4fd75ca00b15bdeb74db4329397d7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.5/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:09cd19176e9038bafd6796364d87a711745dcb8fffdb1b8a49d5d71fe307e0f6
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.11.5/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:e792f1a0ed7deed4057e8b58ab1f7867c88cd1dfcee2ad4d556db69567c7d01d
     # https://github.com/cert-manager/cert-manager/releases/download/v1.11.5/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:d58fad2317b5de337b5e4387578be9ea4c13e18ff431e1e0dc5f8cb8e747ff15
   '1.12.0':
@@ -231,10 +297,14 @@ cmctl_checksums:
     darwin-arm64: sha256:dab75d342302d11b2fa88a23cbb1e35f3aff1c57e84d13fc071a179f3f5761a6
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.0/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:ab525ac545d56cd6a2158eb5c73a856e4d4ddbbe8a90221f345ecbdbdf61ff5b
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.0/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:bd984aac027eb4e8b94937787151aa3ac337c8a2fdbf6abe9534063340f87fc9
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.0/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:050a522d70712ac98025ecdcc6cfad5cd07392232e339dd43d56de61c673e594
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.0/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:f47a1f3f53dd5f31072f330929a2bb5d088b77bc8f52777c39cb70fa31764088
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.0/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:e994033f5c125cc0378898e5027deb50d2d4d37f2fe95645305cdb4d6e24daf5
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.0/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:36d8e56c4457ab374cc8f9dd6564c1ce6ea02e51908031428ae85e62a75a2eaf
   '1.12.1':
@@ -244,10 +314,14 @@ cmctl_checksums:
     darwin-arm64: sha256:54d6b677d6d8796c74bedf6e5134c1a342bcd9f400c53deaa842238cd16a7de6
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.1/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:50ea6fbf49859158f3b233aabeaff55b8230a621079fe71c3f8ca3429dbc4f62
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.1/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:a63858ad1bec0774682141f250e23fda93ffaf65ce9e064b51dc72d0d6f717fd
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.1/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:49fcd5ace212d8cb27cf7649c7e79c4c8c70c5b8c30f01cda77f3aef1dfdf628
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.1/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:262763ee542489cd7fb4d738e965526e943bb12848b5e6c30e3976ac0452a534
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.1/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:9cee95f9fcaca1d10db76d98d15367090246c7769861f6794c7499d6cb486f98
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.1/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:6d8f7e6b43bdc27c645c466913ccdde1c8241d89d0cc49add73a3a55f53c210d
   '1.12.2':
@@ -257,10 +331,14 @@ cmctl_checksums:
     darwin-arm64: sha256:bb78231865b860f8c90ac26a30687f4b0026fec8ffcba799096b36fd8908937a
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.2/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:4cc995ba2223ebc15b79213e08d8a99abed7a4800bb2daa67a3b88a237394e42
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.2/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:e4276e72d1cef0a1cfb1c671d1ab93248995f4dfae6fac3076f54b03fd6ed045
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.2/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:fc355b1d44236e144eee68497cc275a074381cdebf1b419d23477a151382329e
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.2/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:40ba3d56d2dda9c28a0f71a85328fe2be5883849241ef50087e3ba499fa4ecd0
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.2/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:34a3dca60edc2a2edb8ec7a12c0eb2541b61d67d99eed1c70c65bd70b85e85fe
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.2/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:9004b1c701bcce3442fc7245618a6ac18048e2cb726b6c470bd1c4a82245a651
   '1.12.3':
@@ -270,10 +348,14 @@ cmctl_checksums:
     darwin-arm64: sha256:a56613a84f846e80a98055a0f0962825d8df8eac194c3854e47ec8845bb5acad
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.3/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:09c1e86fec4a8c73385a7045f6b4c1771ccb4f2250a741f699f5833b6a397220
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.3/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:f29f71c7dfea68f1a164b1db28760de59afeb89469bc617773cfe958f79fb537
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.3/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:57076b139df1cb858d4c25cc86ce21e7d09663ba2526adefd452512ad5caa0c0
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.3/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:4933e2f92f3b19463a7ed5d603a4e6f57fc4c3bf8b936f18670c562222964dcc
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.3/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:486c08e7ae20e81c232573d0ee4187ade60faa7b3834798b8bf164881bef9870
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.3/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:f7e3f3e26467e5f3b3978b31d8ca897c0b1f0d6fb343d0128c21b47154fe329e
   '1.12.4':
@@ -283,10 +365,14 @@ cmctl_checksums:
     darwin-arm64: sha256:be90f71644ff4109e0fd23e4c7d246f4f6b0416d4f49f32b3a1bd17df8c516b3
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.4/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:65469c1fb8c352f0171fb4b9c8fdc7c51be5e922f3c2f4284848702c6fb70538
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.4/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:3c925adf21a1a70ef34669da361523a5b26bcb9e2028dc20d42dc7273f4e4ed7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.4/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:617d12660cf518fe1a338d3e54f59b39b77477a18081fbb8070481c735e096ef
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.4/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:0f41319bd7fec1f862b544ed0233b1f2c461b50a492e2dc60762d6ca548ff852
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.4/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:96aad57e7b64eeb8d20033814402d26b2d9cf5efa4db8cc6f243b0dd37bb086a
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.4/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:1d5e6f57ff0112e13c506ba43c675b3740a61014da1e986090fbd679109372bd
   '1.12.5':
@@ -296,10 +382,14 @@ cmctl_checksums:
     darwin-arm64: sha256:fd13ed4c4a5172f6df6334c9265c30e752b75b37f9bc20a6eb7e5d857eb54ede
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.5/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:9023d256e4dfe8db02b9087f8c0cc9224c443045f1ce84d6222ea448c29237e1
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.5/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:0ba649b5d58ebb415069e46d6329433027356e1ec238abdaf2e126cebcaf83e2
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.5/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:d9704fd3435c919c16842a6c5143efe1df99eb9003cf48f496f8a9838210267b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.5/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:155ac9fe9402294bfd09518d856eade5272465383519a14ce8f453c64d05ace9
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.5/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:2740fcfc68bdd51a407f2d5787b1994929b776539e749746d80190ed1aaf85f1
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.5/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:689009297553d6840e5beec0bc18e06d5ddb215f5156c3cd1d93be119d57eb7d
   '1.12.6':
@@ -309,10 +399,14 @@ cmctl_checksums:
     darwin-arm64: sha256:c9533163db3b6ecb8b80d57c679c0a52631539b3638bf70f5dcaf14f14fb449c
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.6/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:e88e1ecbfd980e148d9f5a237cb2465dbf8d4e5e385057a4381b7fccd288be4f
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.6/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:906540cbd0c231085a0270df2e669412993f77b8d88ec26027fbfb48774a6ed4
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.6/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:5ec270db10f858d23d82766a107cab7d03ca6490be6075aa2a4d2e481fd62f81
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.6/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:46767c2bf7f05572d8779ce6e337f45a787d360886923071926d51f636af315e
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.6/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:e1cb3181b650ed124b8d66f5a8c6c0dacff654b06acba0ea678bfdd69ef9966c
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.6/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:08f91a8e4f734152d31b97aa569a121e3e4c1b74238e13fe70b7bb8ab5454469
   '1.12.7':
@@ -322,10 +416,14 @@ cmctl_checksums:
     darwin-arm64: sha256:45212251cac107833cf7273294c8177d62c80b33ca8042cd4a67d02ab7a172e7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.7/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:bf47f11c8fc637ea18da84e36ab7c9ad5e40449fd04afcbbc25ce5ae3f22d038
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.7/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:40454b946c64c9b57a46eb8319c2a8ab86af850c967281d3bc1e9cc1a8f0eeeb
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.7/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:f9b759f2795dcb8f2f5420bda21bb24cbb5842de0d059d509c1243c8efa5ef63
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.7/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:4995ead6cb6105c7eee914ac23e86425f649af38388ad44cb55ddd6f7d565ede
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.7/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:5885438f0c8e8d535798d9ce350eae6777e7d4ea7c3f1beebda388a0cc2f164f
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.7/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:ac458366b9c280fa52a4b0c628b8068af1ec197de98eb04ebd9ea32b29c56d7f
   '1.12.8':
@@ -335,10 +433,14 @@ cmctl_checksums:
     darwin-arm64: sha256:a21cac442b892ba15325df6bcba4902296c4746579775162793ff9d82963dc3f
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.8/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:671983df7eee07d50acc223bdb59f62f8a994091800407c64f7a745f58bd61e6
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.8/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:586503a7a089dd5798e0980f26e6b9b71bd8c52566118fc67cd7728ef40d5a4a
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.8/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:58a3c8fe1542f7b635014cc908718e0c1a5580c2a8d7ffe6575f97d663f0f378
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.8/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:3257898a607598fe4b0e5d0cededc4f6f08e170a0a3ab5384c50b67b156a72fd
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.8/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:3c3ddeb80e252baeaf2c8bfb45260a6821b3f954509004663cc67f7ded49e48e
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.8/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:41be6c6e34076330162e86554631fe367581063e7ca5f8a738e2f61ebffa2c5a
   '1.12.9':
@@ -348,10 +450,14 @@ cmctl_checksums:
     darwin-arm64: sha256:e3cb5376eeb028db3fda55fb657ad4bc9630ee530714d17cbd273d7542522b69
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.9/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:0299ca144d9468d1c1f045227e1043f5ff4e6aa1db00d62a86144addbd5c65ea
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.9/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:105db6ab782f6d598f804ff9ea49760a6591d4254110e7ce9ec099e8697b79bd
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.9/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:bfa61b6afa96f0080b4a2b586e866caa8963a01d774c4c91189c5e899f7055e8
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.9/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:d5801c44815b3c5025ac72d7e3fd26dc87f465847c86b7b5013140e1cf303055
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.9/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:659f08b9a877e1112291e2c8389b3073d1b6fbda953813cab06a7ca114726555
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.9/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:a346a4475f2549f096e62e5ec6ba971fc16a5a6a11fc63476cc7064fd7033fee
   '1.12.11':
@@ -361,10 +467,14 @@ cmctl_checksums:
     darwin-arm64: sha256:23c6fb99b7a63b653f8d92fd01a6f381a44fe2876c66eadb0bd842e42b84f776
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.11/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:c511931513a40d7ce05115a5d55c8596aff67f218b2b5f809583ed16ae03db21
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.11/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:dee013bcffbcfd27b9006f86e64b2e29ca1a61f468a8caa0d1e0dc031e4548de
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.11/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:83872bd1760085a4f84c9fe3d8a8239404d653ee63f14cc0c944368f0c04817a
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.11/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:e51f2fccc5de9b6a624646b7912519b0d7203ddfa2ca2e0c422ea6f4663d7c60
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.11/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:36c96f2da02a2ed091b1a822f475b1ada0fd9fea6e21237d1d03c2a07cad658e
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.11/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:429ee4197fe68a42f06b28947dd30225d5b93bbafef51e3a09bd56a90f19515e
   '1.12.12':
@@ -374,10 +484,14 @@ cmctl_checksums:
     darwin-arm64: sha256:2e22543adbb6de7fa50e4df1153acc941e8e6589dd3bd69f7be8c35257f68401
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.12/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:22999fe0f7514a539f76b944e1a53695bcbd43d7096599c446a1e014f07a16a0
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.12/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:c46f6d5c74c6f431b12ac2092c3457799b15fb592f054daad7eb69d9a55546f4
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.12/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:e5730887fd8e246b843ffcddc18eaf9e0ccf2fc27ba57172bec69c6fc2bf2e79
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.12/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:c611365aa28caeaae112b4675894180a17341ad3f3999cc89e65e91909f0d07b
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.12/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:7925ec611b59ee18864e7d89eb043028ba75b1465f726390c114b4b320223d12
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.12/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:dfc14158b681652b067ec86e1b873a54760adbcef4c79807cb7b13715088f6f4
   '1.12.13':
@@ -387,10 +501,14 @@ cmctl_checksums:
     darwin-arm64: sha256:a18c77c1f7f50bc2d36b5ce6ae080dab9d8ae30f4eca56f1d442a0dd2a568954
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.13/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:0d2cba5d7c9dff80ac8ba00328744d6c19c5470dd5b606fb1ef6f50b3ec82ce4
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.13/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:5fce906144c77f0b09752a73063c59426b9d2053ba1527a3ea52bb82bb3684f1
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.13/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:d9c9e5b79f5a2330e08c7f7366e1862a88fcc7018d44c0b6c0708e7b8225d0e7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.13/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:ae44b8a5f998ac73df62f124433800a6cb36434726a89ebaf5de57a92db8bbc5
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.13/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:2260b51f565bdd11522b283173226f47350d7f534e9ad7ef95f80bef88a638d4
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.13/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:43ee52b2d386953eb4184ae98f101e3ed2788e863050ef7912cf5a62c762106f
   '1.12.14':
@@ -400,10 +518,14 @@ cmctl_checksums:
     darwin-arm64: sha256:40e25f1a7da50f4a47fc60c2120c0a42a6efd446e5ba7be045b2fd71190f0436
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.14/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:649586f319ab3c2ee8011645d3a2ab78e88120be978d10b193796e7b83cd3e04
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.14/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:f1b361b48bdee19eec012c84418dd9178f1bcb48259688580ab3d59045beedbb
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.14/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:d63f640ddcb0ee59da9e2efed435fcda4da9e8437c3d2c3ff95de3321f690247
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.14/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:d2138d03359e8726353319a0b11dc0aa808b8e05ceca5692efa894ee046584c8
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.14/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:02aa0ab5bea4b433f66a4e7a4ac8bed3c58325e3e7bfd8302fdcb0375365667f
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.14/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:a828093d66ace18494043e096787895f7434079db448c25bdda2a2551ab595c8
   '1.12.15':
@@ -413,10 +535,14 @@ cmctl_checksums:
     darwin-arm64: sha256:d91189deb5208f7104f4cc7a444bb4fc3022c2bcc6cf9d9f92c27c096578e84b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.15/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:f6ffe50158bf668baabcb36340be4b2c8e3ccf6406ab520a3bb35c68c97e5950
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.15/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:5bf425cb821133d70b6530b371bb61416ebe48d6f4aa6aba7fd67dccd7411f18
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.15/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:ff2568da6b578c934ffd6ebd409f14cc79cd1ff85b802dd6b7fbb43c2ea65386
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.15/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:67f2697ff523666768a21ff25a5373ceafc98d58bfe4f9e4ff3ef7f98441a3c2
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.15/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:9bbab3af9749f28598d101ffc6f91928f2359e371631ec403e5079276dd971da
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.15/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:ceab4e44e58821bdf6a93ad7fe6388fc3def26f6d229302152e8a8be76841a90
   '1.12.16':
@@ -426,10 +552,14 @@ cmctl_checksums:
     darwin-arm64: sha256:d56513d64c837be5c264d09854ab3521965fee957d1f5fd8a4e646138ece5406
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.16/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:08a572a886b609c6a5ad5027344a9c23a8fd8c50387281484891740bcfb77b41
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.16/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:885c4b4db7b950c9cce9a5f011b785e9c881c325c842a9fe145bd44010d81b90
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.16/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:7211194def8dafce9818b2831398ec37002ef5f5a77f161caa17c67dc4a086e7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.16/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:dc4b32319025da8acb5fb73652b1edfb9b998bd482bfa2b3f4bfd1b5edfaf404
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.16/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:efb11a8b137fb517181e4910bf201c3513a673ce6e8f4a2d2405270d14724fe2
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.16/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:4018c4c4fe04df8643c0bd031251040161b7cc3d8f3b8b6592e90018f94a3307
   '1.12.17':
@@ -439,10 +569,14 @@ cmctl_checksums:
     darwin-arm64: sha256:068b77f1d325e94209e4f6efceb84cd263a72d05b157bcd4a1966ecd1e6744b5
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.17/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:faa03a77059c617a9bb99516f500d4c9f62bf13f16bafb4ba2f2463b55716140
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.17/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:1755cc9cd551540ab48e64e7a35615ef18e31d97da1007114f9bfd94511b318e
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.17/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:dedf0e59b8e19c26fb08c6ccac8cc7bc0e6b4494b11757e5fb3b2f3cc90cb7df
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.17/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:fceceb5c01eacf2577707b35871507d39d0e2dd4e88df747741418ec8db7afe7
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.12.17/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:6ef6d6371f98daff83cd86bfdf35c7cbf960275640e48c1052fe5ea6099fe5a0
     # https://github.com/cert-manager/cert-manager/releases/download/v1.12.17/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:ac02566d0e97fd64d150dcf382bf47c790341f816e77fea78c1a780747691d6a
   '1.13.0':
@@ -452,10 +586,14 @@ cmctl_checksums:
     darwin-arm64: sha256:0cdc1c2dc24131ed033e1ce82ac8157edcae579d4522c4ac73c899a10eb148b0
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.0/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:4749928454472429794a33a17b8db12f78743ca022df28d508491fe55969a5c5
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.0/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:d2fb84fb73829f29718f847f20836b8145da964308d7a100a9a393b25bed98be
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.0/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:971a376c8e97f0f4ffa2fee630d05209ffdd007ec2e7533f10ad2db2e49e59c7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.0/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:1a9b46809ee6b0b9ab92dd0f46e5c4f23c842faf61e6ad0bb8e4f23eecfaaf27
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.0/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:4ac155c2b9a731a677ff626264ee64e6c597c06623727464a1681c1a24650391
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.0/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:02b18cf59a00ad05560d26c9e4c7d0f33ed34af480a08bf7ae16d4afdc89387c
   '1.13.1':
@@ -465,10 +603,14 @@ cmctl_checksums:
     darwin-arm64: sha256:15c77bd8f701fcd81b04ee6c2e8ea1c4f1fb3fcb28f2a48ad666e539c8d352cd
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.1/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:7b853073a62ded5778f458113e17a88d632f8bb502d380929b518b1e3eb2f351
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.1/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:218c47a416fc02a897999c1a6ac3c7e74baae2f601cbd55c83295fa6065b4fb1
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.1/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:318796c8fda5e8c8301623a354853caafc2ae4995db296fcb1c78d4c7d38d7cb
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.1/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:be26537ab7d139f6df02dcb00ffdf97e34f97670ec43299434e83d0f4680ce47
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.1/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:1e14ab4207ffa92155c68f4eadd08603f3764968cc62057226502f40f7aec410
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.1/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:796b23f62a6b379a51e17b6d8d1e1fb7512bce56ba9cc53496fd4ec15914caf6
   '1.13.2':
@@ -478,10 +620,14 @@ cmctl_checksums:
     darwin-arm64: sha256:51066511660fdc47178e4fa0a3ef9964a9cdb7dc524d7ce60aedf8d960a47f91
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.2/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:e552cd56e0e93b644f1f5065e4fa71c63bb964470e51aaa610f30cd82808ebfd
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.2/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:6cdb520c65c5f4fab6c30734b1e4042ce4a5599d421bfc28bf4ede4369eb460b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.2/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:2f5a233063ec58a61fbde2ab0119b509965d21ef7fee9cad527db8d528effe23
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.2/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:dbb0e5f1a182958ad2c59563ff732cbbd1a9df4c635968431444370fc4cb5ed0
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.2/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:8bb291670c6c8191dd269a16d904101c1ba151fa4bf6cdfba8a5481c54bed5a7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.2/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:5b03b090976a02577ec1cf88a152c5d33e1c6db3e5c7b27a17340c0808ba167f
   '1.13.3':
@@ -491,10 +637,14 @@ cmctl_checksums:
     darwin-arm64: sha256:fd69659d01c126002b1b4dfff5c0d4c70e5d15789ea112ebe08cc9c8b2a48b12
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.3/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:b72b8c67203fb49caac038814baf530f5aac0fd02b154bda41210fd8df918c11
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.3/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:0dfb464e974e9296a149c21560535c44da01f6fc71f30659a98ec960188b26e6
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.3/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:954eda94cab2770b22dcd86ea5644782f549f7be82215d853e210544f000bb45
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.3/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:19e3ad9bdcdc9ddb46b1710a9b6b38ebeb0d67b46bc531925799946526bfd2d7
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.3/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:b157e305d356fe9429bb910c0ff0d238fdb437b149f2a58f82e9177f92682955
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.3/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:30b610f73b811e1f8dec4d07c3e218514e6237ed4bc74f13f6e2932c950121d6
   '1.13.4':
@@ -504,10 +654,14 @@ cmctl_checksums:
     darwin-arm64: sha256:067bc6e4feab5a72469d3e656ca47fec864e307d6b0f0c2fe7c626fbcfba84fc
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.4/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:dcbe90bfeaa7d910f664d6268a39534d2d0daf489975724650c2b21aaa520de4
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.4/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:b724ff7dbf5d0afe60fdf1ab880a8188a8af0407d2d2ce9666d6e0f3e187c36b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.4/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:81e1ec0850b347cd8fdf97779ab472c3707c1a06e9c529acac4843ee43bf1b55
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.4/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:db8568e52e398506eb064d5edb905f3d997cfaa649d314b86bbb331b29d8dc08
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.4/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:1e2a23b7c4b02fc9d4825aa8d633ed7d5646bbc6a7cfd64382bdc91ed406a218
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.4/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:9a034b365bca0f616c32f66a029acfae980e46684cf1550e3379a296c5fdf614
   '1.13.5':
@@ -517,10 +671,14 @@ cmctl_checksums:
     darwin-arm64: sha256:686c5a0701b8e9e1295f9763a3a978bff6395f15db5240e48dcdb42974ba5c3c
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.5/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:b8766ee0bf2cd210dff28bf4f3286994b6bbfb6bf321832e9e61f79aadff3738
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.5/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:c5264094bd55de57925fc5cbcd61c6afd57ee16738f12187352553951fe78494
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.5/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:709c3d902a251c8a8bb4f2b6a107524a59429cff121653468447ffc55deb067e
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.5/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:237ec0f73c1df597c4a55b19e770ec2246e2ab0f236114bfacf1501f56cc2743
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.13.5/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:dbbcbc73aaac5c77f6503c85a2d08939cf255352913e0d3d1ce9d7bc821e6216
     # https://github.com/cert-manager/cert-manager/releases/download/v1.13.5/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:8f21beb3cb9dd0f2f165b49ebd3e343992d3707c42eba3baf557ada6eb3f4e60
   '1.14.0':
@@ -530,10 +688,14 @@ cmctl_checksums:
     darwin-arm64: sha256:b1c7674ef4b4718e2a8b44ce3e705b746e36c24ac4e85054261e2f820229b49b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.0/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:b50b4631bdccad8ba5ecf00e38da88c72140d521fb2886675eaebff875bc5e2a
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.0/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:8e799f2764190e1222a8bcfab83edc4b86aeddec5c7c74085262e7e49551c456
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.0/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:712450c8c0d8b726a3f9f636650ea90dc4d3a0fbe4655629603e52827f15e241
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.0/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:cecaadc07963dcacf2434be38f8b092693e1624ae3645a6651df309ccd7d3a9e
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.0/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:4a56eaf0808777d7e5710fd5a770741e420a9e70b3f5c4fe0b1458c95e90ad78
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.0/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:a0fc164fffa0b76f8e9c585d421ac2d11d6e74d718888398284bb518fb69d20f
   '1.14.1':
@@ -543,10 +705,14 @@ cmctl_checksums:
     darwin-arm64: sha256:8cc49cae2ebf637a0d3e5a9c36460e782e7bb49e6574ec5b6529455ea9415902
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.1/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:688c842707c268ab9b418e26edbbc7741aef278569c1dc5d4ff0badc82c3071c
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.1/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:7be99157facec0802bad7eaa2f440e6d9e26d7d1326b6396454cc5d055f680ca
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.1/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:2b978314e8953eadfe441c2533bff714fecf7f186e0323bfc46640248faa7d51
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.1/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:c0d13ea85cd871b7d3145ce81448472336cb7a9703012a89d3284f6783a25708
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.1/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:53f227f7ad9e022e0276a35a12092e4cde9adae9d3e7283a89b476cf1f36aaee
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.1/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:6165f906827848db2f1f25d97e0a20c8351831d978cbfb5874f865fab3f2c4a3
   '1.14.2':
@@ -556,10 +722,14 @@ cmctl_checksums:
     darwin-arm64: sha256:ee5cd08488acb20945208f7d468ef0727fa22e7337d450f2998b42f13dbff0cf
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.2/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:83799401665fa834b7f25e4f18e3fdd324c26003aacdf939ef493a1fec22c5b8
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.2/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:2f8cdf0f01adb42cdca418b9ddd97dc7ba626326dc8dc2e176e383539e56efd9
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.2/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:7d1904fe4d7a6f73f2a9ada733828c545bcd9416290e8f56960b973073bd9844
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.2/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:84ba0c034e8d29ed602569d6fc91acbddf55b0c071d63f97c74496b71be0bb71
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.2/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:a7d1c8ce0883ef3ee69b357046874f0f80fdd500c6ee2473dd3be5f5be100a9b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.2/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:fbe421df3d0334eeabacdfb2a303e1adabc1cc095e1b1dd40349be0cbff51d28
   '1.14.3':
@@ -569,10 +739,14 @@ cmctl_checksums:
     darwin-arm64: sha256:87450396d87f1ae14151305e0ab569a46346e027b408f12eb218e1b8540956f2
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.3/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:1b6213992de69856fbbe30991109a71b264b639bcc44a8d4aecdc06674e6aade
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.3/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:23f82b21feb4e5c9c8b72d5a4fef11a553e64148939325033b38e142bf6572e7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.3/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:4c5fccd20683090ce86363b8dab520de7bb145befa4ba3e96daeb5940b1d849c
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.3/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:81fe5b9258752a9d6aaf9778c4873a90078adb5d256ed72eecd5a825b6419d78
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.3/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:0680ced51ebc4f23033a0370f112171b08b541e54ef1c20f04e9cd5d9ea74bca
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.3/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:8bb43cca8dac4bac2296a2d3471a54bebf49a054bfeb8a4d402900179bd58b56
   '1.14.4':
@@ -582,10 +756,14 @@ cmctl_checksums:
     darwin-arm64: sha256:498bac44269c8e80111f7e4b7b9a5e06f8aac4bb53fd979b990903a2ed1922a8
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.4/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:7e8b799c6eb39ab3ddb7d597e5c72e38ee9e5d8dc37f8175ae0e1f86cd3ab7a0
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.4/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:954e31cd591085d33a63c6474e24b6a2bf2c664bd9c2c260d014341b284645cc
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.4/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:2b92aaabbe1e88657b6f73bf761dfb8541c38e39c1ec370c7d3ed1a47084b861
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.4/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:0f1967efcd011d7fcffc232db94c37ffe533933bf39645721fac58b276d08364
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.4/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:9de248edbef180066514f323c46cfddfcf8ed931420f6bc2f2e94357ef46cdb5
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.4/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:73319be047e6486c5a21d82ba1ae4245f8b4c085ad6369c57c234cca6b685374
   '1.14.6':
@@ -595,10 +773,14 @@ cmctl_checksums:
     darwin-arm64: sha256:76854a1ab58af18a89fd0198486feec08b6a5e6756f11eec2000ba3b3ebc8487
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.6/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:dde32d62470c78f80744903e98974c5455a46dc64a4721689475c1ed3181d5bf
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.6/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:6e519b5cacb1932f1bc54c3456bedfccd01fbbee8c5b37d33bec01716b529809
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.6/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:a75ec5090bee7a4c609cd56cb1cb29e3e1587492aabcab12efd191c492540655
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.6/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:beb62a4b3da0714476d5d3a918d237855ca77a6eec27d4cfd79136e889013d93
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.6/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:d3eac1a6e6ace3be53c9f523429b2e79a4e67d51a78993a72f0c12900c1f5d54
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.6/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:a75aea91668a982236f40b029d314181fbf96ed0f8c17e50b72368a379be8d85
   '1.14.7':
@@ -608,10 +790,14 @@ cmctl_checksums:
     darwin-arm64: sha256:44405b9e39032e8d5064566e6bc2c895daec364feae679bffe900e4b74d0b3f3
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.7/cmctl-linux-amd64.tar.gz
     linux-amd64: sha256:a260d812ea4e2c3acbfd8902ec5b56112b251fc5254c89820346dbefe19d06b2
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.7/cmctl-linux-arm.tar.gz
+    linux-arm: sha256:93732838b23107664ed7cd0431067ea643e2943d6c9a99e88fc446be990991c7
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.7/cmctl-linux-arm64.tar.gz
     linux-arm64: sha256:91393a37332a2fcc102193afc6d1880e71d46fec01da2e6666f080155096070b
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.7/cmctl-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:c2b37a584fc7a260284797b24b94f365c2dcc7bca0274671f84f9c2026d7a1d8
+    # https://github.com/cert-manager/cert-manager/releases/download/v1.14.7/cmctl-linux-s390x.tar.gz
+    linux-s390x: sha256:9a23233d7657fa71861871fb61ecd8387c6b2a008e82962de3247dd61e1ca1f0
     # https://github.com/cert-manager/cert-manager/releases/download/v1.14.7/cmctl-windows-amd64.tar.gz
     windows-amd64: sha256:da0fb31490bd821b0b8156c900c78d8fbbf36042823b3827684cee36522121ac
   # https://github.com/cert-manager/cmctl/releases/download/v2.1.0/checksums.txt
@@ -622,10 +808,14 @@ cmctl_checksums:
     darwin-arm64: sha256:afa98eb88342ca4eaeba84feaa4cff14c8defd8f96c7ae6781e2cdab0955e13f
     # https://github.com/cert-manager/cmctl/releases/download/v2.1.0/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:9a932578121ca2f920f3eafd72dfaa82cf37b67910891a757b460bcffc158bf4
+    # https://github.com/cert-manager/cmctl/releases/download/v2.1.0/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:7fdf0a4249a830ea4ae196bbfc7a6a21215f8fdc8f27e4d7905bec577f1a5d11
     # https://github.com/cert-manager/cmctl/releases/download/v2.1.0/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:6f903b8554f7e608ba3d156878f3720480b5dd693400e0354f2c88b94e4b9de0
     # https://github.com/cert-manager/cmctl/releases/download/v2.1.0/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:cff39fcd02105d5e2a7b0e23317854135ebc7a2779595bbd1b15d3d0afa31ff9
+    # https://github.com/cert-manager/cmctl/releases/download/v2.1.0/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:191e9910585cefe4116aecee1fdff8c45740514e32d12d53c58e9474d138bf9f
     # https://github.com/cert-manager/cmctl/releases/download/v2.1.0/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:4c80a6afd8a5ad3ab65fc6f39d3ce55a8db5e7836ef4998b105a9d7820dae330
   # https://github.com/cert-manager/cmctl/releases/download/v2.1.1/checksums.txt
@@ -636,10 +826,14 @@ cmctl_checksums:
     darwin-arm64: sha256:6d229acf37177e238c01a5fced38cb4b9e7d0895ae6bca3d1ff33bae6528f992
     # https://github.com/cert-manager/cmctl/releases/download/v2.1.1/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:56e6ff9a36a339340f1218a44cd81415871838c089def4cb1c52944413c8836f
+    # https://github.com/cert-manager/cmctl/releases/download/v2.1.1/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:056c87e8fa50c0fb46ea33bb570cfb8352602f87c8a5b3138ee73ce295ce3361
     # https://github.com/cert-manager/cmctl/releases/download/v2.1.1/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:9249fe224552f8a93148ca07405daa7beab59eed8725abd8a8583bdff95ccc78
     # https://github.com/cert-manager/cmctl/releases/download/v2.1.1/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:e2087c89a5555c49e7ead90bf71ba73c4ef9f468b0c94c3169c376dc3ad7f547
+    # https://github.com/cert-manager/cmctl/releases/download/v2.1.1/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:19bc58e537d0870a80e45938215d0d46e617a73f498adcb0a146c69d4907cb48
     # https://github.com/cert-manager/cmctl/releases/download/v2.1.1/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:e6c4e6438c9e4662638bdd778ee04ab187d003b1eace81c13820b3b442a35ea9
   # https://github.com/cert-manager/cmctl/releases/download/v2.2.0/checksums.txt
@@ -650,10 +844,14 @@ cmctl_checksums:
     darwin-arm64: sha256:1cc49f8c5911b947f23bc94f039759460dd08cf185a031b5d72c316a29ef110d
     # https://github.com/cert-manager/cmctl/releases/download/v2.2.0/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:06adf44556c1bdb3a7eb7e853ec0f23cfa78ecfab79f238fd5b0e878d1bf32f6
+    # https://github.com/cert-manager/cmctl/releases/download/v2.2.0/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:d6472473116f82ae572a487b6c14f271a271583ad333bfc179c8b6b616738b22
     # https://github.com/cert-manager/cmctl/releases/download/v2.2.0/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:df1112f431fbe0518a5578fb92342069ffe213bda8bef3d31cb5186df9f99651
     # https://github.com/cert-manager/cmctl/releases/download/v2.2.0/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:37b335f4166b29accd4b020bb3b48342a9f131f3d8c153fbb1029ff51c6a8e14
+    # https://github.com/cert-manager/cmctl/releases/download/v2.2.0/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:e192b2beaf697b1ea3768b70c654baa2ce1013313e2a2416c784cc894e210549
     # https://github.com/cert-manager/cmctl/releases/download/v2.2.0/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:a74dfe3a6bd51e19701f8fd9c89f57677b9e169d05f45546963d6960dd64fcd2
   # https://github.com/cert-manager/cmctl/releases/download/v2.3.0/checksums.txt
@@ -664,10 +862,14 @@ cmctl_checksums:
     darwin-arm64: sha256:2c3bd8b668a3ee7214e8ca390197cba3c0a50768b13fececefe406218cb5447c
     # https://github.com/cert-manager/cmctl/releases/download/v2.3.0/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:db0130d4b35c91f7f6f399427184f07bf950a82d107b0585bb5943aad1bd4be5
+    # https://github.com/cert-manager/cmctl/releases/download/v2.3.0/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:ee272a3f1980fbf5454c5f77566b775a9cce913db28194bea7c76c51e0dc2cf9
     # https://github.com/cert-manager/cmctl/releases/download/v2.3.0/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:ddcd2833ca65f62178d9102e2ac691a5d77239f5bcb95f7b9031c639b9156637
     # https://github.com/cert-manager/cmctl/releases/download/v2.3.0/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:83c1b8dc60d26b80bc04ea8d8a81eec3600a140459e59aebf25ebfcbb819d0f1
+    # https://github.com/cert-manager/cmctl/releases/download/v2.3.0/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:034b2ccab657cb2d4fcb60288a98e3cae8f429b91b78486dba6f51e7b84eda19
     # https://github.com/cert-manager/cmctl/releases/download/v2.3.0/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:a76a09acc4cc6176da409f0bde9ace0ea2c9dc98ae4613563b729c72aae72015
   # https://github.com/cert-manager/cmctl/releases/download/v2.4.0/checksums.txt
@@ -678,10 +880,14 @@ cmctl_checksums:
     darwin-arm64: sha256:dc1866ad20a8946348204054b16fa2eb928c98804364f9a6bcb92ddf651c92e2
     # https://github.com/cert-manager/cmctl/releases/download/v2.4.0/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:78b8150ed75f4b0ddba9a4e38fad69d37d71bfc175497782d673ddaa5203e500
+    # https://github.com/cert-manager/cmctl/releases/download/v2.4.0/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:9839e871f2f37e47eaba914a7ba01c5b873ee9a8ec6d60e84439b1fb01819769
     # https://github.com/cert-manager/cmctl/releases/download/v2.4.0/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:fb7df4a875146bfa982219016c466e5b15a9132b8378b1c3fa596e8e86dc5f3d
     # https://github.com/cert-manager/cmctl/releases/download/v2.4.0/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:3622cfa764c6fc405d32230b0de20fe5b3bbdef7ea3d5c41b04b75fe7644d5b7
+    # https://github.com/cert-manager/cmctl/releases/download/v2.4.0/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:2e219bb4bb0e28351998708bf4aba50c47242c2989287b8a4163b78e044d94e7
     # https://github.com/cert-manager/cmctl/releases/download/v2.4.0/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:85c930a5d181b6ce80a53d50edb0c5f379aa525b170ec8fd85bef42e41943b86
   # https://github.com/cert-manager/cmctl/releases/download/v2.4.1/checksums.txt
@@ -692,10 +898,14 @@ cmctl_checksums:
     darwin-arm64: sha256:df9efe9696bf8faf1ee6ebdcc79c47ca809ff36df31c2609686e529d8d830ea7
     # https://github.com/cert-manager/cmctl/releases/download/v2.4.1/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:78e66db213d95604e9072c34d3424d3667cbc92fc852e8e39acb6942742cb7e5
+    # https://github.com/cert-manager/cmctl/releases/download/v2.4.1/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:667d34fc28d4bb9a7aa7ea9c3dd32519a6497efb3d184fdb41ae1dfb31fec979
     # https://github.com/cert-manager/cmctl/releases/download/v2.4.1/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:d3e84e5d55244f5e0b99890af8a22930e7ac5d1c59a1bdf21acf47469b03285e
     # https://github.com/cert-manager/cmctl/releases/download/v2.4.1/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:7482e24951bb1fd0e6583e4116fb0c0430f7329597c29d95ada0e7fcb7845e4c
+    # https://github.com/cert-manager/cmctl/releases/download/v2.4.1/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:d83dc67d3c2229d6e24c279afc823e552e293d1d4c778a37bc2c62334c6a4173
     # https://github.com/cert-manager/cmctl/releases/download/v2.4.1/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:0c25d1f9485fc7848499cce2c2d802cb1e61d001814c09a1e8502fcdf2875a17
   # https://github.com/cert-manager/cmctl/releases/download/v2.5.0/checksums.txt
@@ -706,10 +916,14 @@ cmctl_checksums:
     darwin-arm64: sha256:91c372b9cf24a261ff6d74de875e73667e5b11f836170e1b9fe1ee3e07522298
     # https://github.com/cert-manager/cmctl/releases/download/v2.5.0/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:e2dfdf1032e3a442a24b03b996fadb0b8cfeb08ec532c8d724e0178e7e90c7ab
+    # https://github.com/cert-manager/cmctl/releases/download/v2.5.0/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:edca7956ef92d8da44b9e967be5886436e65190952be20922af3c75e90a309f9
     # https://github.com/cert-manager/cmctl/releases/download/v2.5.0/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:c46bca0ca061844f973612c15abeb7fbe65621ee9255524f3d17bf0cb3779b09
     # https://github.com/cert-manager/cmctl/releases/download/v2.5.0/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:6aa74bc4a41b1325345feef2d90cd6facc5494078072e249b4e8aba174e7c96b
+    # https://github.com/cert-manager/cmctl/releases/download/v2.5.0/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:92babd6da11089032e22e7bcf7da10a3e7d5b823343a9adb696c001316d39b9a
     # https://github.com/cert-manager/cmctl/releases/download/v2.5.0/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:ee7113f4438a9bbd135cf5614bcad8b7145f04e701dd9baa7196b598a49aef16
   # https://github.com/cert-manager/cmctl/releases/download/v2.6.1/checksums.txt
@@ -720,10 +934,14 @@ cmctl_checksums:
     darwin-arm64: sha256:1034806a49eec92273e2508b527df99cbdf8a3d4f6b6e8f152e4b5acbd504192
     # https://github.com/cert-manager/cmctl/releases/download/v2.6.1/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:ac1f2a38bdf56138e2450192eb68f8181a7a2f8e2f48d0d0ef16a0c813571d33
+    # https://github.com/cert-manager/cmctl/releases/download/v2.6.1/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:fd0e4fded64985fb8c8999d972b810ece4a42c142bbdd89d3ec928bc3a3cb72a
     # https://github.com/cert-manager/cmctl/releases/download/v2.6.1/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:2737daf5381c21506929a30b38786714f83adcef40967a481246d3aa2c62ba48
     # https://github.com/cert-manager/cmctl/releases/download/v2.6.1/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:ad1b1887ed4f22c88e5261ddcc08337745e2c7be926af9637e80e0b1fa2ac179
+    # https://github.com/cert-manager/cmctl/releases/download/v2.6.1/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:4c48246aa2c49a3098d7109204382ef41910411e1304a62ebb467d92d44a3562
     # https://github.com/cert-manager/cmctl/releases/download/v2.6.1/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:8c2e12e2e320df741b42feae2ed60eca37ff167eccb0b4df97663419a93b583f
   # https://github.com/cert-manager/cmctl/releases/download/v2.6.2/checksums.txt
@@ -734,10 +952,14 @@ cmctl_checksums:
     darwin-arm64: sha256:bffccede78a27d8c5efc28aa8a71c5b9b243cd65753e1ea606c858b445a000a3
     # https://github.com/cert-manager/cmctl/releases/download/v2.6.2/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:8f7f92e28cfc506cd90a97976cb443f2e0f54136cbd4e7bbcf890b6b5ee53511
+    # https://github.com/cert-manager/cmctl/releases/download/v2.6.2/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:4f61a682bff0ebc92d736a3cba70c6d4b70780505ebf20a70c1b32d618e387a7
     # https://github.com/cert-manager/cmctl/releases/download/v2.6.2/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:1d53c93fde916268e055e7ef29a30bc52023cd1564593982797f67b490e827a5
     # https://github.com/cert-manager/cmctl/releases/download/v2.6.2/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:c8901ce2f165bfaa67edcc706aa0f2fdfdc5f2ec55bc21f20f61b48170cc3cc6
+    # https://github.com/cert-manager/cmctl/releases/download/v2.6.2/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:33ee561f7dc52d072450a70720e5063b972a89909478dc06f091a5fe840a99b9
     # https://github.com/cert-manager/cmctl/releases/download/v2.6.2/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:f337a8b7399977a0d5aaea67b6a2128244276952427aeb933c72b1d8a9b7bc00
   # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/checksums.txt
@@ -748,9 +970,13 @@ cmctl_checksums:
     darwin-arm64: sha256:b356fdab9a5801f7860ab84151def9506f2af797e0a5e19023864149b31b557e
     # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_linux_amd64.tar.gz
     linux-amd64: sha256:550e31cd5147b68b032e3cf3f85f3da19f5944a9b88b385edd58b7b79dc2e8c7
+    # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_linux_arm.tar.gz
+    linux-arm: sha256:3de47b52f8b1e91ae0b8cf202f48db0df4a8c0def2df12e7965bf3e549709204
     # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_linux_arm64.tar.gz
     linux-arm64: sha256:b7661ec223ab2904b2b448e508075dd6854ef42b56dd228fa48710ae60c9d246
     # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_linux_ppc64le.tar.gz
     linux-ppc64le: sha256:d8e7aacbac9bad1d15d8effc11da46107541036d4d4d5d787c894f4f5a9dcfe5
+    # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_linux_s390x.tar.gz
+    linux-s390x: sha256:05ad3c0c83dc5c0740a31fad8712f000a1b28f28102a54cbcd9acd85d460d583
     # https://github.com/cert-manager/cmctl/releases/download/v2.7.0/cmctl_windows_amd64.tar.gz
     windows-amd64: sha256:00bca41820ba888b997440ed952ff837a25db98d5fa9167253f36dee85958c55
